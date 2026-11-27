@@ -8,7 +8,7 @@ and I'm now combining that with machine learning to work on intelligent agents,
 simulation and interactive systems.
 
 ## 🔭 What I'm working on
-- Starting my MSc in AI (2026)
+- Starting my Master's in AI (2026)
 - Learning: PyTorch, reinforcement learning
 - Building: ...
 
