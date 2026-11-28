@@ -10,7 +10,7 @@ simulation and interactive systems.
 ## 🔭 What I'm working on
 - Starting my Master's in AI (2026)
 - Learning: PyTorch, reinforcement learning
-- Building: ...
+- Building: Cs2 demo analysis model's
 
 ## 🛠️ Tech stack
 **AI / ML:** Python · PyTorch
